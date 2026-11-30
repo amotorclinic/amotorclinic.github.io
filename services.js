@@ -1,6 +1,6 @@
 /*
  * A Motor Clinic — Services data
- * Real photographs hosted online.
+ * Images hosted on Wikimedia Commons.
  * No local image files required.
  */
 
@@ -9,9 +9,9 @@ const MY_SERVICES = [
     num: "01",
     icon: "",
     title: "BLDC & EV Motors",
-    // EV Hub Motor / Stator Image
-    image: "https://images.pexels.com/photos/3379862/pexels-photo-3379862.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
-    imageAlt: "EV Hub Motor and Stator",
+    // ১ নং: BLDC স্ট্যাটর ও ইভি হাব মোটর
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Brushless_DC_motor_stator.jpg/800px-Brushless_DC_motor_stator.jpg",
+    imageAlt: "BLDC motor stator",
     status: "active",
     points: [
       "2W / 3W / Commercial EV Hub Motor",
@@ -24,9 +24,9 @@ const MY_SERVICES = [
     num: "02",
     icon: "",
     title: "AC Induction Motors",
-    // Industrial AC Motor Image
-    image: "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
-    imageAlt: "Industrial AC Induction Motor",
+    // ২ নং: কপার ওয়াইন্ডিংসহ খোলা ইন্ডাকশন মোটর
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Induction_motor_cutaway.jpg/800px-Induction_motor_cutaway.jpg",
+    imageAlt: "Induction motor cutaway",
     status: "active",
     points: [
       "1φ / 3φ Industrial & Pump Motor Rewinding",
@@ -39,9 +39,9 @@ const MY_SERVICES = [
     num: "03",
     icon: "",
     title: "DC & Servo Motors",
-    // DC Motor / Armature Circuit Image
-    image: "https://images.pexels.com/photos/163100/circuit-circuit-board-resistor-computer-163100.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
-    imageAlt: "DC Motor, Armature and Circuit Board",
+    // ৩ নং: আর্মেচার ও কম্যুটেটরসহ বাস্তব DC মোটর (ডায়াগ্রামের বদলে)
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/DC_motor_assembly.jpg/800px-DC_motor_assembly.jpg",
+    imageAlt: "DC motor armature and commutator",
     status: "active",
     points: [
       "Carbon Brush & Commutator Resurfacing",
@@ -54,9 +54,9 @@ const MY_SERVICES = [
     num: "04",
     icon: "",
     title: "Specialty Motors",
-    // Workshop/Technician with Machine Image
-    image: "https://images.pexels.com/photos/3862365/pexels-photo-3862365.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
-    imageAlt: "Technician repairing specialty motor",
+    // ৪ নং: গিয়ারবক্সসহ স্টেপার মোটর
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Stepper_motor.jpg/800px-Stepper_motor.jpg",
+    imageAlt: "Stepper motor",
     status: "active",
     points: [
       "Stepper & Gear Motor Repair",
