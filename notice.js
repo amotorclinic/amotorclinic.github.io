@@ -1,6 +1,6 @@
 const NOTICE_CONFIG = {
-  isVisible: true,
-  text: "⚡ A Motor Clinic — EV, Industrial, Drone, Fan & all electric motor repair. Chat on WhatsApp for a quick quote.",
+  isVisible: false, // ভবিষ্যতে নোটিশ দেখাতে চাইলে এটিকে 'true' করে দিন
+  text: "⚡ Expert Electric Motor Repair & Rewinding — EV, Industrial, Pump & Home Motors. Chat on WhatsApp for a quick quote.",
   bgColor: "rgba(0, 255, 178, 0.1)",
   textColor: "#00ffb2"
 };
