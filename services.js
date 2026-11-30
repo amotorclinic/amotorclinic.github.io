@@ -1,6 +1,6 @@
 /*
  * A Motor Clinic — Services data
- * Real photographs hosted online by Unsplash.
+ * Real photographs hosted online.
  * No local image files required.
  */
 
@@ -9,8 +9,9 @@ const MY_SERVICES = [
     num: "01",
     icon: "",
     title: "BLDC & EV Motors",
-    image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&h=500&q=80",
-    imageAlt: "Electric vehicle charging and EV technology",
+    // EV Hub Motor / Stator Image
+    image: "https://images.pexels.com/photos/3379862/pexels-photo-3379862.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
+    imageAlt: "EV Hub Motor and Stator",
     status: "active",
     points: [
       "2W / 3W / Commercial EV Hub Motor",
@@ -23,8 +24,9 @@ const MY_SERVICES = [
     num: "02",
     icon: "",
     title: "AC Induction Motors",
-    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&h=500&q=80",
-    imageAlt: "Industrial engineering and machinery workshop",
+    // Industrial AC Motor Image
+    image: "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
+    imageAlt: "Industrial AC Induction Motor",
     status: "active",
     points: [
       "1φ / 3φ Industrial & Pump Motor Rewinding",
@@ -37,8 +39,9 @@ const MY_SERVICES = [
     num: "03",
     icon: "",
     title: "DC & Servo Motors",
-    image: "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?auto=format&fit=crop&w=800&h=500&q=80",
-    imageAlt: "Electronic control board and electrical components",
+    // DC Motor / Armature Circuit Image
+    image: "https://images.pexels.com/photos/163100/circuit-circuit-board-resistor-computer-163100.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
+    imageAlt: "DC Motor, Armature and Circuit Board",
     status: "active",
     points: [
       "Carbon Brush & Commutator Resurfacing",
@@ -51,8 +54,9 @@ const MY_SERVICES = [
     num: "04",
     icon: "",
     title: "Specialty Motors",
-    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&h=500&q=80",
-    imageAlt: "Technician working with specialist equipment",
+    // Workshop/Technician with Machine Image
+    image: "https://images.pexels.com/photos/3862365/pexels-photo-3862365.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop",
+    imageAlt: "Technician repairing specialty motor",
     status: "active",
     points: [
       "Stepper & Gear Motor Repair",
