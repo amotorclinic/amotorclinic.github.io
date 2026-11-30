@@ -3,6 +3,7 @@ const MY_SERVICES = [
     num: "01",
     icon: "",
     title: "BLDC & EV Motors",
+    // ইভি হুইল/হাব মোটরের ছবি
     image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
@@ -16,6 +17,7 @@ const MY_SERVICES = [
     num: "02",
     icon: "",
     title: "AC Induction Motors",
+    // ইন্ডাস্ট্রিয়াল বা ফ্যান মোটরের ছবি
     image: "https://images.unsplash.com/photo-1565043666747-69f6646db940?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
@@ -29,7 +31,8 @@ const MY_SERVICES = [
     num: "03",
     icon: "",
     title: "DC & Servo Motors",
-    image: "https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?w=800&h=500&fit=crop&q=80&auto=format",
+    // ইলেকট্রনিক মোটর বা সার্কিটের ছবি
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=500&fit=crop&q=80&auto=format", 
     status: "active",
     points: [
       "Carbon Brush & Commutator Resurfacing",
@@ -42,7 +45,8 @@ const MY_SERVICES = [
     num: "04",
     icon: "",
     title: "Specialty Motors",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop&q=80&auto=format",
+    // মোটর রিওয়াইন্ডিং বা ওয়ার্কশপের ছবি
+    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
       "Stepper & Gear Motor Repair",
