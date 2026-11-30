@@ -183,15 +183,7 @@
       radial-gradient(circle at 30% 30%, rgba(0,255,178,0.35), transparent 60%),
       radial-gradient(circle at 70% 70%, rgba(124,92,255,0.3), transparent 60%);
   }
-  .card-icon{
-    position:absolute; top:14px; left:14px; z-index:2;
-    width:46px; height:46px; border-radius:12px;
-    background:rgba(6,8,15,0.7); backdrop-filter:blur(10px);
-    border:1px solid var(--border-hi);
-    display:flex; align-items:center; justify-content:center;
-    font-size:1rem; font-family:'Space Grotesk',sans-serif; font-weight:700; color:var(--primary);
-  }
-  /* Removed .num-tag CSS which caused the duplicate number on top right */
+  /* CSS for the number tag is completely removed */
   
   .card-body{padding:22px 22px 22px; display:flex; flex-direction:column; flex:1;}
   .card-body h3{font-family:'Space Grotesk',sans-serif; font-size:1.1rem; color:#fff; margin-bottom:14px; font-weight:600; line-height:1.35;}
@@ -499,14 +491,11 @@
           const card = document.createElement("div");
           card.className = "card reveal";
           const safeTitle = s.title.replace(/'/g, "\\'");
-          const iconHtml = s.icon ? s.icon : s.num;
           
-          // Removed the <span class="num-tag">${s.num}</span> from here
           card.innerHTML = `
             <div class="card-media">
               <img src="${s.image}" alt="${s.title}" loading="lazy"
                    onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
-              <div class="card-icon">${iconHtml}</div>
             </div>
             <div class="card-body">
               <h3>${s.title}</h3>
