@@ -3,8 +3,8 @@ const MY_SERVICES = [
     num: "01",
     icon: "",
     title: "BLDC & EV Motors",
-    // ইভি হুইল হাব মোটরের ছবি
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Electric_bicycle_hub_motor.jpg/800px-Electric_bicycle_hub_motor.jpg",
+    // ইভি মোটর / কপার কয়েলের ছবি
+    image: "https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
       "2W / 3W / Commercial EV Hub Motor",
@@ -17,8 +17,8 @@ const MY_SERVICES = [
     num: "02",
     icon: "",
     title: "AC Induction Motors",
-    // খোলা মোটর বা স্টেটর রিপেয়ারিং এর ছবি
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Induction_motor_stator.jpg/800px-Induction_motor_stator.jpg",
+    // খোলা মোটর / স্টেটর ওয়্যারিংয়ের ছবি
+    image: "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
       "1φ / 3φ Industrial & Pump Motor Rewinding",
@@ -31,7 +31,7 @@ const MY_SERVICES = [
     num: "03",
     icon: "",
     title: "DC & Servo Motors",
-    // মোটরের ভেতরের কয়েল/রোটরের ছবি
+    // ইলেকট্রনিক সার্কিট / মোটর কানেকশনের ছবি
     image: "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=800",
     status: "active",
     points: [
@@ -45,7 +45,7 @@ const MY_SERVICES = [
     num: "04",
     icon: "",
     title: "Specialty Motors",
-    // ওয়ার্কশপের ছবি (আপনার পছন্দ অনুযায়ী অপরিবর্তিত)
+    // ওয়ার্কশপের ছবি (অপরিবর্তিত)
     image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
