@@ -3,8 +3,8 @@ const MY_SERVICES = [
     num: "01",
     icon: "",
     title: "BLDC & EV Motors",
-    // ইভি মোটর / কপার কয়েলের ছবি
-    image: "https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?w=800&h=500&fit=crop&q=80&auto=format",
+    // ১ নং: ইভি হাব মোটরের ছবি
+    image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
       "2W / 3W / Commercial EV Hub Motor",
@@ -17,8 +17,8 @@ const MY_SERVICES = [
     num: "02",
     icon: "",
     title: "AC Induction Motors",
-    // খোলা মোটর / স্টেটর ওয়্যারিংয়ের ছবি
-    image: "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=800&h=500&fit=crop&q=80&auto=format",
+    // ২ নং: খোলা মোটর বা স্টেটর রিওয়াইন্ডিং এর ছবি
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
       "1φ / 3φ Industrial & Pump Motor Rewinding",
@@ -31,8 +31,8 @@ const MY_SERVICES = [
     num: "03",
     icon: "",
     title: "DC & Servo Motors",
-    // ইলেকট্রনিক সার্কিট / মোটর কানেকশনের ছবি
-    image: "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=800",
+    // ৩ নং: কপার রোটর/কয়েল বা ইলেকট্রনিক সার্কিটের ছবি
+    image: "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
       "Carbon Brush & Commutator Resurfacing",
@@ -45,7 +45,7 @@ const MY_SERVICES = [
     num: "04",
     icon: "",
     title: "Specialty Motors",
-    // ওয়ার্কশপের ছবি (অপরিবর্তিত)
+    // ৪ নং: ওয়ার্কশপের ছবি (আপনার পছন্দ অনুযায়ী)
     image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=500&fit=crop&q=80&auto=format",
     status: "active",
     points: [
